@@ -1,0 +1,15 @@
+C:\Users\Desktop\source\repos\lab6\lab6\bin\Debug\net10.0\lab6.exe
+C:\Users\Desktop\source\repos\lab6\lab6\bin\Debug\net10.0\lab6.deps.json
+C:\Users\Desktop\source\repos\lab6\lab6\bin\Debug\net10.0\lab6.runtimeconfig.json
+C:\Users\Desktop\source\repos\lab6\lab6\bin\Debug\net10.0\lab6.dll
+C:\Users\Desktop\source\repos\lab6\lab6\bin\Debug\net10.0\lab6.pdb
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.AssemblyInfoInputs.cache
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.AssemblyInfo.cs
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.csproj.CoreCompileInputs.cache
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.dll
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\refint\lab6.dll
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.pdb
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.genruntimeconfig.cache
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\ref\lab6.dll
+C:\Users\Desktop\source\repos\lab6\lab6\obj\Debug\net10.0\lab6.csproj.Up2Date
